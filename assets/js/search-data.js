@@ -30,11 +30,22 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-my-fish-shell-ai-setup-on-macos",
+        },{id: "post-how-i-power-the-starlink-mini",
+      
+        title: 'How I power the Starlink Mini <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+      
+      description: "BackgroundI sometimes like to go on road trips to remote areas without a mobile data signal. Therefore, when the Starlink Mini dropped below $300, it popped up on my radar, and when it went down to $239 in fall of 2025, I pulled the trigger (and have found the standby plan sufficient for my needs). Now it&#39;s $149 in the USA, making it even more compelling IMO.      How should you power itDirectly from the starter battery? I&#39;d hesitate because it&#39;s physically inconvenient, the voltage is barely above the minimum of 12V, and if you forget to disconnect, it could still drain the starter battery a bit.What are some good ways to power the Starlink Mini from the car (directly or indirectly)?These are the products I have for powering the Starlink:UGREEN 130W USB-C PD adapterUSB-C cable: no longer available, but I would recommend a similar one where the reviews say it works with Starlink, and as short as is still convenient while minimize the voltage drop (mine is 3 m so it can go from the cargo area to the roof mount)UGREEN USB-C PD 145W power bank: you might wonder about this one, but it works (!) and allows you to untether the Starlink from the car for some time, which is very convenientIf you already have a power station with USB-C PD 100 or higher, that kind of cable I mentioned above lets you plug it in there. The external power bank is optional for the added convenience so the big power station can stay in the car.      ReferencesYouTube video by David Abela",
+      section: "Posts",
+      handler: () => {
+        
+          window.open("https://dev.to/klaeufer/how-i-power-the-starlink-mini-36mk", "_blank");
+        
+      },
+    },{id: "post-my-fish-shell-ai-setup-on-macos",
       
         title: 'My fish shell AI setup on macOS <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
       
-      description: "I installed the fish shell and fisher plugin manager through the malt package manager client (you can also use Homebrew, and I&#39;m showing the paths resulting from a Homebrew install). I also just started using the Starship prompt.The instructions also work on Linux, but you&#39;d need to install a current version of fish through the corresponding PPA:sudo add-apt-repository ppa:fish-shell/release-4Once installed, you can choose fish as your default shell:$ chsh -s /opt/homebrew/bin/fish # set as systemwide shellThen I installed these plugins using fisher. You can read the documentation in their Github repos:❯ fisher listjorgebucaran/fisherrealiserad/fish-aifranciscolourenco/donejethrokuan/zpatrickf1/fzf.fishreitzig/sdkman-for-fish@v2.1.0You need to install the related tools, such as fzf, sdkman, etc. separately.Here are my settings for tide to look like omz and sdkman to work as intended.❯ cat ~/.config/fish/config.fisheval &quot;$(brew shellenv)&quot;fish_add_path $HOME/.local/binfish_add_path $HOME/.cargo/binif status is-interactive    # Commands to run in interactive sessions can go here    starship init fish | source    enable_transienceendGroq (not to be confused with Grok) can provide a free API key for fish AI integration, where you can type a shell comment and a hotkey, and fish expands it to the actual shell command.❯ cat ~/.config/fish-ai.ini[fish-ai]configuration = groq[groq]provider = groqmodel = openai/gpt-oss-20bapi_key = ...I had to add these completions to get git tag TAB to work.❯ cat ~/.config/fish/completions/git.fishcomplete -c git -n &#39;__fish_seen_subcommand_from tag&#39; -f -a &#39;(command git tag 2&amp;gt;/dev/null)&#39;",
+      description: "I installed the fish shell and fisher plugin manager through the malt package manager client (you can also use Homebrew, and I&#39;m showing the paths resulting from a Homebrew install). I also just started using the Starship prompt.The instructions also work on Linux, but you&#39;d need to install a current version of fish through the corresponding PPA:sudo add-apt-repository ppa:fish-shell/release-4Once installed, you can choose fish as your default shell:$ chsh -s /opt/homebrew/bin/fish # set as systemwide shellThen I installed these plugins using fisher. You can read the documentation in their Github repos:❯ fisher listjorgebucaran/fisherrealiserad/fish-aifranciscolourenco/donejethrokuan/zpatrickf1/fzf.fishreitzig/sdkman-for-fish@v2.1.0You need to install the related tools, such as fzf, sdkman, etc. separately.Here are some of my settings, including starship for manage the shell prompt.❯ cat ~/.config/fish/config.fisheval &quot;$(brew shellenv)&quot;fish_add_path $HOME/.local/binfish_add_path $HOME/.cargo/binif status is-interactive    # Commands to run in interactive sessions can go here    starship init fish | source    enable_transienceendGroq (not to be confused with Grok) can provide a free API key for fish AI integration, where you can type a shell comment and a hotkey, and fish expands it to the actual shell command.❯ cat ~/.config/fish-ai.ini[fish-ai]configuration = groq[groq]provider = groqmodel = openai/gpt-oss-20bapi_key = ...I had to add these completions to get git tag TAB to work.❯ cat ~/.config/fish/completions/git.fishcomplete -c git -n &#39;__fish_seen_subcommand_from tag&#39; -f -a &#39;(command git tag 2&amp;gt;/dev/null)&#39;",
       section: "Posts",
       handler: () => {
         
@@ -107,25 +118,11 @@ ninja.data = [{
           window.open("https://github.com/klaeufer", "_blank");
         },
       },{
-        id: 'social-gitlab',
-        title: 'GitLab',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://gitlab.com/klaeufer", "_blank");
-        },
-      },{
         id: 'social-ieee',
         title: 'IEEE Xplore',
         section: 'Socials',
         handler: () => {
           window.open("https://ieeexplore.ieee.org/author/37550735300/", "_blank");
-        },
-      },{
-        id: 'social-instagram',
-        title: 'Instagram',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://instagram.com/klaeufer", "_blank");
         },
       },{
         id: 'social-linkedin',
@@ -156,11 +153,11 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=Rs0f_nMAAAAJ", "_blank");
         },
       },{
-        id: 'social-stackoverflow',
-        title: 'Stackoverflow',
+        id: 'social-semanticscholar',
+        title: 'Semantic Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://stackoverflow.com/users/4778618", "_blank");
+          window.open("https://www.semanticscholar.org/author/38962044", "_blank");
         },
       },{
         id: 'social-work',
