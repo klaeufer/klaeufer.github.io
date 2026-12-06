@@ -157,7 +157,7 @@ ninja.data = [{
         title: 'Semantic Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.semanticscholar.org/author/38962044", "_blank");
+          window.open("https://www.semanticscholar.org/author/1807030", "_blank");
         },
       },{
         id: 'social-work',
