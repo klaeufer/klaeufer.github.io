@@ -49,7 +49,7 @@ I also served in various administrative roles, including assistant chair (1998-2
 
 ## Hobbies
 
-Music (saxophone), trail running (non-ultra), strength training, soccer, day hiking, nordic skiing, sailing, traveling (especially scenic driving on unpaved backroads leading to remote trailheads and campsites, aka "overlanding"), current affairs, movies/series.
+Hiking, trail running (non-ultra), nordic skiing, soccer, sailing, strength training, traveling, current affairs, movies/series, music (saxophone).
 
 ## Quotes
 
