@@ -10,10 +10,10 @@ dblp_url: https://dblp.uni-trier.de/pid/l/KLaufer.html # your DBLP profile url
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
 github_username: klaeufer # your GitHub user name
-gitlab_username: klaeufer # your GitLab user name
+# gitlab_username: klaeufer # your GitLab user name
 ieee_id: 37550735300 # your ieeexplore.ieee.org/author/id
 # inspirehep_id: # Inspire HEP author ID
-instagram_id: klaeufer # your instagram id
+# instagram_id: klaeufer # your instagram id
 # kaggle_id: # your kaggle id
 # keybase_username: # your keybase user name
 # lastfm_id: # your lastfm id
@@ -29,9 +29,9 @@ orcid_id: 0000-0002-7548-0876 # your ORCID ID
 research_gate_profile: Konstantin-Laeufer # your profile on ResearchGate
 scholar_userid: Rs0f_nMAAAAJ # your Google Scholar ID
 # scopus_id: # your profile on Scopus
-# semanticscholar_id: # your Semantic Scholar ID
+semanticscholar_id: 38962044
 # spotify_id: # your spotify id
-stackoverflow_id: 4778618 # your stackoverflow id
+# stackoverflow_id: 4778618 # your stackoverflow id
 # telegram_username: # your Telegram user name
 # unsplash_id: # your unsplash id
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
