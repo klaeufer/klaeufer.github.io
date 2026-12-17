@@ -9,7 +9,7 @@ subtitle: >
   <br/>
   Pronouns: he/él/er/lui
   <br/>
-  <a href="https://scholars.luc.edu/en/persons/konstantin-l%C3%A4ufer">Research profile</a>
+  <a href="https://scholar.google.com/citations?user=Rs0f_nMAAAAJ&hl=en">Google Scholar</a>
   &bull;
   <a href="https://github.com/klaeufer/cv/releases/latest/download/klaeufer.pdf">CV</a>   
   &bull;
