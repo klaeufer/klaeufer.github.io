@@ -7,21 +7,21 @@ nav: true
 nav_order: 6
 ---
 
-## Spring 2027 (tentative)
+## Spring 2027
 
 - COMP 335/435: Formal Methods in Software Engineering
   - Tue 16:15-18:45 LSC
-  - Sakai site: TODO
+  - [Brightspace D2L site])https://brightspace.luc.edu/d2l/home/30035)
   - [Course website](https://lucformalmethodscourse.github.io)
   - [Syllabus](https://lucformalmethodscourse.github.io/90-syllabi.html)
 - COMP 371/471: Theory (and Practice) of Programming Languages
   - MWF 10:25-11:15 LSC
-  - Sakai site: TODO
+  - [Brightspace D2L site](https://brightspace.luc.edu/d2l/home/30048)
   - [Course website](https://lucproglangcourse.github.io)
   - [Syllabus](https://lucproglangcourse.github.io/90-syllabus.html)
 - Office hour:
   - Tue 18:45-19:15 (after class - no appointment required)
-  - Mon/Wed/Fri TBD (please use [Calendly](https://calendly.com/laufer) to make an in-person or online appointment)
+  - Mon/Wed/Fri 14:00-15:00 (please use [Calendly](https://calendly.com/laufer) to make an in-person or online appointment)
 
 ## Fall 2026
 
