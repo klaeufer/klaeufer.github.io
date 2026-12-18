@@ -11,7 +11,7 @@ nav_order: 6
 
 - COMP 335/435: Formal Methods in Software Engineering
   - Tue 16:15-18:45 LSC
-  - [Brightspace D2L site])https://brightspace.luc.edu/d2l/home/30035)
+  - [Brightspace D2L site](https://brightspace.luc.edu/d2l/home/30035)
   - [Course website](https://lucformalmethodscourse.github.io)
   - [Syllabus](https://lucformalmethodscourse.github.io/90-syllabi.html)
 - COMP 371/471: Theory (and Practice) of Programming Languages
