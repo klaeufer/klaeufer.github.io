@@ -1,7 +1,7 @@
 #!/bin/bash
 
+# Refresh the site bibliography before starting Jekyll.
 PATH=/opt/homebrew/opt/ruby/bin:$PATH
-. .venv/bin/activate
 
 ./tools/get-zotero-bibtex.sh
-bundle exec jekyll serve
+uv run --no-project --with-requirements requirements.txt bundle exec jekyll serve
