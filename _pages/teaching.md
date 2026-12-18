@@ -37,7 +37,7 @@ nav_order: 6
   - [Syllabus](https://github.com/klaeufer/lucadvoopcourse/blob/main/Syllabus2025Fall.md)
 - Office hour:
   - Tue 18:45-19:15 (after class - no appointment required)
-  - Mon/Wed/Fri TBD (please use [Calendly](https://calendly.com/laufer) to make an in-person or online appointment)
+  - Mon/Wed/Fri 14:00-15:00 (please use [Calendly](https://calendly.com/laufer) to make an in-person or online appointment)
 
 ## Code examples
 
