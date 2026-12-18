@@ -1,4 +1,10 @@
-#!/usr/bin/env python
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["bibtexparser>=1.4.3,<2.0.0"]
+# ///
+
+"""Normalize Zotero BibTeX exports for the site's Jekyll Scholar bibliography."""
 
 import argparse
 import bibtexparser
