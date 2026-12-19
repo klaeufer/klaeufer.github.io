@@ -9,7 +9,7 @@ See also [klaeufer/cv](https://github.com/klaeufer/cv).
 
 ## Rebuilding the site
 
-To rebuild the site after updating the publications, manually rerun the [Deploy site](https://github.com/klaeufer/klaeufer.github.io/actions/workflows/deploy.yml) workflow.
+To rebuild the site after updating the publications in the Zotero web library, manually rerun the [Deploy site](https://github.com/klaeufer/klaeufer.github.io/actions/workflows/deploy.yml) workflow.
 
 ## Customizations and fixes
 
